@@ -1,0 +1,40 @@
+{
+  "name": "iskra",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "cross-env NODE_OPTIONS=--no-experimental-strip-types TS_NODE_PROJECT=tsconfig.json webpack serve --env mode=development",
+    "build:dev": "cross-env NODE_OPTIONS=--no-experimental-strip-types TS_NODE_PROJECT=tsconfig.json webpack --env mode=development",
+    "build:prod": "cross-env NODE_OPTIONS=--no-experimental-strip-types TS_NODE_PROJECT=tsconfig.json webpack --env mode=production"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^20.8.3",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/webpack": "^5.28.3",
+    "@types/webpack-dev-server": "^4.7.2",
+    "cross-env": "^10.1.0",
+    "css-loader": "^7.1.5",
+    "html-webpack-plugin": "^5.6.8",
+    "mini-css-extract-plugin": "^2.10.2",
+    "sass": "^1.108.2",
+    "sass-loader": "^17.1.1",
+    "style-loader": "^4.0.0",
+    "ts-loader": "^9.6.2",
+    "ts-node": "^10.9.1",
+    "typescript": "5.6",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.1",
+    "webpack-dev-server": "^6.1.0"
+  },
+  "dependencies": {
+    "@svgr/webpack": "^8.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
