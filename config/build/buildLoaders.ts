@@ -10,7 +10,15 @@ export function buildLoaders(options: BuildOptions): ModuleOptions['rules'] {
         },
         {
             test: /\.s[ac]ss$/i,
-            use: [MiniCssExtractPlugin.loader, "css-loader", "sass-loader"]
+            use: [MiniCssExtractPlugin.loader, "css-loader", {
+                loader: 'sass-loader',
+                options: {
+                    additionalData: `@use "styles/functions" as *;\n@use "styles/variables" as *;\n@use "styles/mixins" as *;`,
+                    sassOptions: {
+                        loadPaths : [options.paths.src]
+                    }
+                }
+            }]
         },
         {
             test: /\.tsx?$/,

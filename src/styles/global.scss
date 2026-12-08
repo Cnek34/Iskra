@@ -1,0 +1,39 @@
+@font-face {
+  font-family: "Neutral Face";
+  src: url("@/fonts/NeutralFace.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Manrope";
+  src: url("@/fonts/Manrope-VariableFont_wght.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+  font-family: $font-text;
+  color: $color-black;
+  margin: 0;
+  background-color: $color-white;
+}
+
+html {
+  --refRes: 1920;
+  font-size: calc(100vw / var(--refRes) * 10);
+
+  @media (max-width: 530px) {
+    --refRes: 360;
+  }
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: $font-main;
+  font-weight: 400;
+  margin: 0;
+}
+
+p, span, a {
+  margin: 0;
+}

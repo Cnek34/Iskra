@@ -1,0 +1,5 @@
+@use "sass:math";
+
+@function px2rem($pixels) {
+  @return math.div($pixels, 10) * 1rem;
+}

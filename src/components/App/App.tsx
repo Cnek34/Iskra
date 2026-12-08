@@ -1,9 +1,10 @@
+import MainPage from '@/page/MainPage';
 import './App.scss';
 
 const App = () => {
     return (
-        <div>
-
+        <div className='app'>
+            <MainPage />
         </div>
     )
 }
