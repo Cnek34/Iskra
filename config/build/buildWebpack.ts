@@ -16,6 +16,7 @@ export function buildWebpack(options: BuildOptions): WebpackConfiguration {
             path: options.paths.output,
             filename: '[name].[contenthash].js',
             clean: true,
+            publicPath: isDev ? '/' : '/Iskra/'
         },
         plugins: buildPlugins(options),
         module: {
