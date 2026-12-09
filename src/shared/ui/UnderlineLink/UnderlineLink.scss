@@ -1,0 +1,27 @@
+.underline-link {
+    grid-area: more;
+    font-size: 1.6rem;
+    line-height: 1.1;
+    color: $color-black;
+    text-decoration-line: underline;
+    text-decoration-style: solid;
+    text-decoration-color: $color-red;
+    text-decoration-thickness: px2rem(1);
+    text-underline-offset: px2rem(2);
+    transition: color 0.4s ease;
+
+    &--disabled {
+        color: $color-light-grey;
+        text-decoration-line: none;
+        pointer-events: none;
+    }
+
+    &:hover {
+        color: $color-red;
+    }
+
+    @include mobile {
+        font-size: 1.4rem;
+        margin-bottom: px2rem(48);
+    }
+}
