@@ -1,0 +1,52 @@
+.arrow-link {
+    width: fit-content;
+    text-decoration: none;
+    color: $color-black;
+    display: flex;
+    justify-content: flex-start;
+    gap: px2rem(16);
+
+    @include mobile {
+        gap: px2rem(8);
+    }
+
+    &__text {
+        font-family: $font-main;
+        font-size: px2rem(80);
+        line-height: 1.1;
+
+        background-image: linear-gradient(
+            to right,
+            $color-black 50%,
+            $color-red 50%
+        );
+        background-size: 200% 100%;
+        background-position: 0 0;
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+        -webkit-text-fill-color: transparent;
+        transition: background-position 0.2s ease;
+
+        @include mobile {
+            font-size: px2rem(32);
+        }
+    }
+
+    &__icon {
+        width: px2rem(32);
+        height: px2rem(32);
+        color: $color-red;
+        margin-top: px2rem(11);
+
+        @include mobile {
+            width: px2rem(20);
+            height: px2rem(20);
+            margin-top: px2rem(5);
+        }
+    }
+
+    &:hover &__text {
+        background-position: -100% 0;
+    }
+}
